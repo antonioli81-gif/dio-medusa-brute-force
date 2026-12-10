@@ -1,0 +1,16 @@
+# Logs e resultados temporários de laboratório
+*.log
+*.txt.bak
+nmap_*.xml
+nmap_*.gnmap
+medusa_output*
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários de editor
+*.swp
+*~
+.vscode/
