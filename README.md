@@ -47,7 +47,12 @@ flowchart LR
 │   ├── mitigacoes.md          # Guia detalhado de defesa e hardening
 │   └── entrega-dio.md         # Modelo de descrição para entrega na plataforma DIO
 ├── images/
-│   └── README.md              # Guia para organização de capturas de tela (evidências)
+│   ├── README.md                      # Índice das evidências visuais
+│   ├── 01-virtualbox-host-only.png    # Simulação da rede Host-Only no VirtualBox
+│   ├── 02-nmap-reconhecimento.png     # Simulação do reconhecimento com Nmap
+│   ├── 03-medusa-ftp.png              # Simulação de força bruta FTP + validação
+│   ├── 04-medusa-dvwa.png             # Simulação de automação no DVWA (web-form)
+│   └── 05-medusa-smb.png              # Simulação de enumeração e password spraying SMB
 ├── scripts/
 │   ├── recon.sh               # Script de reconhecimento inicial com Nmap
 │   └── run_medusa_lab.sh      # Script parametrizado com os cenários do Medusa
@@ -193,9 +198,27 @@ A execução dos testes evidencia por que credenciais fracas e ausência de limi
 
 ---
 
-## 📸 Evidências (Screenshots)
+## 📸 Evidências Simuladas do Laboratório
 
-As capturas de tela do ambiente e das execuções podem ser organizadas na pasta [`images/`](images/README.md) seguindo a convenção documentada lá.
+> [!NOTE]
+> As imagens abaixo são **capturas simuladas ilustrativas** do fluxo completo em laboratório controlado (`192.168.56.101` → `192.168.56.102`), demonstrando a saída esperada em cada etapa.
+
+### 1. Rede Host-Only no VirtualBox
+![Simulação VirtualBox Host-Only](images/01-virtualbox-host-only.png)
+
+### 2. Reconhecimento Inicial com Nmap
+![Simulação Reconhecimento Nmap](images/02-nmap-reconhecimento.png)
+
+### 3. Força Bruta em FTP e Validação
+![Simulação Medusa FTP](images/03-medusa-ftp.png)
+
+### 4. Automação em Formulário Web (DVWA)
+![Simulação Medusa DVWA](images/04-medusa-dvwa.png)
+
+### 5. Enumeração de Usuários e Password Spraying em SMB
+![Simulação Medusa SMB](images/05-medusa-smb.png)
+
+Veja o índice completo em [`images/README.md`](images/README.md).
 
 ---
 

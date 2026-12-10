@@ -1,19 +1,13 @@
-# 📸 Pasta de Evidências (Screenshots)
+# 📸 Pasta de Evidências (Capturas Simuladas)
 
-Esta pasta destina-se às capturas de tela opcionais geradas durante a execução do laboratório nas suas máquinas virtuais.
+Esta pasta reúne as **capturas de tela simuladas ilustrativas** de cada etapa do laboratório controlado (VirtualBox Host-Only, Nmap e Medusa contra FTP, DVWA e SMB).
 
-## Sugestão de Nomenclatura
+## Arquivos Disponíveis
 
-Caso queira adicionar prints da sua própria VM antes de enviar à DIO, salve os arquivos aqui seguindo a ordem:
+1. [`01-virtualbox-host-only.png`](01-virtualbox-host-only.png) — Simulação da configuração de rede *Host-Only* (`vboxnet0`, `192.168.56.0/24`) entre Kali Linux e Metasploitable 2.
+2. [`02-nmap-reconhecimento.png`](02-nmap-reconhecimento.png) — Simulação da varredura `nmap -sV -sC -p 21,80,139,445 192.168.56.102`.
+3. [`03-medusa-ftp.png`](03-medusa-ftp.png) — Simulação da execução do Medusa no módulo `ftp` e validação via cliente `ftp`.
+4. [`04-medusa-dvwa.png`](04-medusa-dvwa.png) — Simulação da automação no formulário web do DVWA com `web-form` e validação HTTP.
+5. [`05-medusa-smb.png`](05-medusa-smb.png) — Simulação da enumeração de usuários SMB (`smb-enum-users.nse`), *password spraying* com `smbnt` e listagem com `smbclient`.
 
-1. `01-virtualbox-host-only.png` — Configuração de rede Host-Only no VirtualBox.
-2. `02-nmap-reconhecimento.png` — Descoberta de portas e serviços do Metasploitable 2.
-3. `03-medusa-ftp.png` — Execução do Medusa no módulo `ftp` e validação de acesso.
-4. `04-medusa-dvwa.png` — Automação no formulário web do DVWA com `web-form`.
-5. `05-medusa-smb.png` — Enumeração de usuários e *password spraying* em SMB (`smbnt`).
-
-Depois de adicionar as imagens, você pode referenciá-las no `README.md` principal usando:
-
-```markdown
-![Execução Medusa FTP](images/03-medusa-ftp.png)
-```
+> Caso deseje substituir por capturas tiradas diretamente da sua VM, basta salvar os prints com os mesmos nomes de arquivo acima.
